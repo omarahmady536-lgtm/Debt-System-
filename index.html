@@ -10,8 +10,8 @@
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
-    <link rel="apple-touch-icon" sizes="180x180" href="logo.png">
-    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="logo.png?v=3.3">
+    <link rel="icon" type="image/png" href="logo.png?v=3.3">
     <title>نظام الديون الاحترافي | Debt System Pro</title>
 
     <style>
@@ -136,8 +136,8 @@
         }
 
         .brand-logo {
-            width: 42px;
-            height: 42px;
+            width: 44px;
+            height: 44px;
             border-radius: 12px;
             background: #000000;
             border: 1px solid var(--border-color);
@@ -146,12 +146,13 @@
             align-items: center;
             justify-content: center;
             flex-shrink: 0;
+            padding: 3px;
         }
 
         .brand-logo img {
             width: 100%;
             height: 100%;
-            object-fit: cover;
+            object-fit: contain;
         }
 
         .brand-title {
@@ -695,7 +696,7 @@
         <div class="header-inner">
             <div class="brand-box">
                 <div class="brand-logo">
-                    <img src="logo.png" alt="Logo" onerror="this.style.display='none'">
+                    <img src="logo.png?v=3.3" alt="Logo" onerror="this.style.display='none'">
                 </div>
                 <div>
                     <div class="brand-title">
@@ -713,10 +714,6 @@
                 <button type="button" class="icon-btn" onclick="forceAppUpdate(this)" title="تحديث البرنامج">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
                     <span>تحديث</span>
-                </button>
-                <button type="button" class="icon-btn" onclick="openModal('install-modal')">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
-                    <span>تثبيت</span>
                 </button>
                 <button type="button" class="icon-btn" onclick="toggleTheme()" aria-label="تبديل المظهر">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
@@ -949,7 +946,7 @@
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.3"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
                         <span>تحديث البرنامج (سحب آخر التعديلات)</span>
                     </span>
-                    <span class="badge badge-muted" id="app-version-tag">v3.2</span>
+                    <span class="badge badge-muted" id="app-version-tag">v3.3</span>
                 </div>
                 <p style="font-size:12px; color:var(--text-muted); margin-bottom:12px; line-height:1.6;">
                     عند رفع أي تعديل جديد على نفس الرابط، اضغط هنا لسحب أحدث نسخة فوراً وتحديث الكاش دون حذف بياناتك أو إعادة تثبيت الأيقونة.
@@ -1277,25 +1274,6 @@
         </div>
     </div>
 
-    <!-- 6. نافذة تعليمات تثبيت البرنامج على الآيفون -->
-    <div id="install-modal" class="modal-backdrop">
-        <div class="modal-sheet">
-            <div class="modal-header">
-                <div class="modal-title" style="color:var(--primary);">تثبيت البرنامج على الآيفون</div>
-                <button type="button" class="close-btn" onclick="closeModal('install-modal')">×</button>
-            </div>
-            <p style="font-size:13px; color:var(--text-muted); margin-bottom:12px; line-height:1.6;">
-                لتحويل النظام إلى <strong>برنامج مستقل بأيقونة على شاشة الآيفون</strong> يعمل بملء الشاشة وبدون إنترنت:
-            </p>
-            <div style="background:var(--bg-subtle); border:1px solid var(--border-color); border-radius:14px; padding:14px; font-size:13px; display:flex; flex-direction:column; gap:10px; margin-bottom:14px;">
-                <div><strong>1.</strong> افتح هذه الصفحة في متصفح <strong>Safari</strong> على الآيفون.</div>
-                <div><strong>2.</strong> اضغط على زر <strong>المشاركة (Share)</strong> في منتصف الشريط السفلي.</div>
-                <div><strong>3.</strong> اختر <strong>"إضافة إلى الصفحة الرئيسية" (Add to Home Screen)</strong> ثم اضغط <strong>إضافة (Add)</strong>.</div>
-            </div>
-            <button type="button" class="btn-primary" onclick="closeModal('install-modal')">فهمت، إغلاق</button>
-        </div>
-    </div>
-
     <!-- حاوية الطباعة المخفية -->
     <div id="print-area" style="display:none;"></div>
 
@@ -1303,7 +1281,7 @@
          6. المحرك البرمجي والمحاسبي
          ================================================================= -->
     <script>
-        const APP_VERSION = 'v3.2';
+        const APP_VERSION = 'v3.3';
         const STORAGE_KEY = 'DEBT_SYSTEM_PRO_V3_DATA';
         let memoryFallback = null;
 
